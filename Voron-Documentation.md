@@ -1,5 +1,3 @@
-# Voron Documentation
-
 Welcome to the world of Voron 3D printers!
 
 This is the a Voron Documentation site. All of the information needed to go from zero to a working Voron printer can be found here.
